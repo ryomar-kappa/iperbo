@@ -345,8 +345,7 @@ httpServer.listen(PORT, () => {
   console.log(`Stats endpoint: http://localhost:${PORT}/stats`);
   console.log(`Started at: ${new Date().toISOString()}`);
   
-  console.log('
-=== System Status ===');
+  console.log('\n=== System Status ===');
   console.log('✅ Room Management System');
   console.log('✅ Game State Management');
   console.log('✅ WebSocket Connection Manager');
@@ -354,8 +353,7 @@ httpServer.listen(PORT, () => {
   console.log('✅ Deck Management System');
   console.log('✅ Game Synchronization');
   console.log('✅ Error Handling System');
-  console.log('====================
-');
+  console.log('====================\n');
 });
 
 module.exports = { app, httpServer, io };
