@@ -1,0 +1,396 @@
+/* ゲームロビーのスタイル */
+.lobby-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.lobby-panel, .room-panel, .connection-panel {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.lobby-panel h2, .room-panel h2, .connection-panel h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* 接続状態表示 */
+.connection-status {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.connection-status.connected {
+  border-left: 5px solid #4CAF50;
+}
+
+.connection-status.connected p {
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+.connecting {
+  color: #FFA726;
+}
+
+.disconnected {
+  color: #F44336;
+}
+
+.loading-spinner {
+  width: 30px;
+  height: 30px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top: 3px solid #FFA726;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 10px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* プレイヤー入力 */
+.player-input {
+  margin-bottom: 25px;
+}
+
+.player-input label {
+  display: block;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.player-input input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  box-sizing: border-box;
+}
+
+.player-input input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(100, 149, 237, 0.3);
+}
+
+/* ボタンスタイル */
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 5px;
+}
+
+.connect-button, .create-room-button {
+  background: linear-gradient(45deg, #4CAF50, #45a049);
+  color: white;
+}
+
+.connect-button:hover, .create-room-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.disconnect-button, .leave-room-button {
+  background: linear-gradient(45deg, #f44336, #da190b);
+  color: white;
+}
+
+.disconnect-button:hover, .leave-room-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(244, 67, 54, 0.3);
+}
+
+.start-game-button {
+  background: linear-gradient(45deg, #FF6B35, #F7931E);
+  color: white;
+  font-size: 18px;
+  padding: 15px 30px;
+}
+
+.start-game-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+button:disabled {
+  background: #cccccc;
+  color: #666666;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ルーム作成フォーム */
+.create-room-form {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.create-room-form h3 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  color: white;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  box-sizing: border-box;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+/* ルーム一覧 */
+.rooms-list {
+  margin-top: 30px;
+}
+
+.rooms-list h3 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 1.3em;
+}
+
+.no-rooms {
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.room-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.room-header h4 {
+  color: white;
+  margin: 0;
+  font-size: 1.2em;
+}
+
+.room-status {
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.room-status.waiting {
+  background: #4CAF50;
+  color: white;
+}
+
+.room-status.playing {
+  background: #FF9800;
+  color: white;
+}
+
+.room-details {
+  margin-bottom: 10px;
+}
+
+.room-details p {
+  color: rgba(255, 255, 255, 0.8);
+  margin: 5px 0;
+  font-size: 0.9em;
+}
+
+.room-players {
+  margin-bottom: 15px;
+  min-height: 20px;
+}
+
+.player-tag {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.9em;
+}
+
+.join-room-button {
+  background: linear-gradient(45deg, #2196F3, #1976D2);
+  color: white;
+  width: 100%;
+}
+
+.join-room-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+}
+
+/* ルーム内表示 */
+.room-info {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.room-info p {
+  color: white;
+  margin: 8px 0;
+}
+
+.players-list {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.players-list h3 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.player-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.player-item.current-player {
+  background: rgba(76, 175, 80, 0.2);
+  border: 2px solid rgba(76, 175, 80, 0.5);
+}
+
+.player-name {
+  color: white;
+  font-weight: bold;
+}
+
+.host-badge {
+  margin-left: 8px;
+}
+
+.you-badge {
+  margin-left: 8px;
+  color: #4CAF50;
+  font-size: 0.8em;
+}
+
+.ready-status {
+  font-size: 0.9em;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.ready-status.ready {
+  background: rgba(76, 175, 80, 0.3);
+  color: #4CAF50;
+}
+
+.ready-status.not-ready {
+  background: rgba(255, 152, 0, 0.3);
+  color: #FF9800;
+}
+
+/* エラーメッセージ */
+.error-message {
+  background: rgba(244, 67, 54, 0.1);
+  border: 1px solid rgba(244, 67, 54, 0.3);
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.error-message p {
+  color: #f44336;
+  margin: 0 0 10px 0;
+  font-weight: bold;
+}
+
+/* レスポンシブデザイン */
+@media (max-width: 768px) {
+  .lobby-container {
+    padding: 15px;
+  }
+  
+  .lobby-panel, .room-panel, .connection-panel {
+    padding: 20px;
+  }
+  
+  .rooms-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .player-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+}

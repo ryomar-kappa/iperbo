@@ -1,0 +1,181 @@
+{
+  "total_cards": 34,
+  "results": {
+    "success": 34,
+    "skipped": 0,
+    "failed": 0,
+    "details": [
+      {
+        "status": "success",
+        "filename": "テラスタルオーブ.jpg",
+        "size": 200244
+      },
+      {
+        "status": "success",
+        "filename": "スピンロトム.jpg",
+        "size": 260065
+      },
+      {
+        "status": "success",
+        "filename": "ふうせん.jpg",
+        "size": 422628
+      },
+      {
+        "status": "success",
+        "filename": "ナンジャモ.jpg",
+        "size": 208651
+      },
+      {
+        "status": "success",
+        "filename": "オーガポン_いどのめんex.jpg",
+        "size": 551441
+      },
+      {
+        "status": "success",
+        "filename": "リーリエの決心.jpg",
+        "size": 630016
+      },
+      {
+        "status": "success",
+        "filename": "アカマツ.jpg",
+        "size": 193978
+      },
+      {
+        "status": "success",
+        "filename": "テラパゴスex.jpg",
+        "size": 535421
+      },
+      {
+        "status": "success",
+        "filename": "ボスの指令.jpg",
+        "size": 182542
+      },
+      {
+        "status": "success",
+        "filename": "コダック.jpg",
+        "size": 153987
+      },
+      {
+        "status": "success",
+        "filename": "メタモン.jpg",
+        "size": 252414
+      },
+      {
+        "status": "success",
+        "filename": "フトゥー博士のシナリオ.jpg",
+        "size": 316484
+      },
+      {
+        "status": "success",
+        "filename": "ネストボール.jpg",
+        "size": 148055
+      },
+      {
+        "status": "success",
+        "filename": "キチキギスex.jpg",
+        "size": 826589
+      },
+      {
+        "status": "success",
+        "filename": "ブライア.jpg",
+        "size": 188192
+      },
+      {
+        "status": "success",
+        "filename": "ハイパーボール.jpg",
+        "size": 162997
+      },
+      {
+        "status": "success",
+        "filename": "タケシのスカウト.jpg",
+        "size": 589878
+      },
+      {
+        "status": "success",
+        "filename": "リザードンex.jpg",
+        "size": 290899
+      },
+      {
+        "status": "success",
+        "filename": "ゼロの大空洞.jpg",
+        "size": 229386
+      },
+      {
+        "status": "success",
+        "filename": "リザード.jpg",
+        "size": 170916
+      },
+      {
+        "status": "success",
+        "filename": "基本炎エネルギー.jpg",
+        "size": 126827
+      },
+      {
+        "status": "success",
+        "filename": "なかよしポフィン.jpg",
+        "size": 170853
+      },
+      {
+        "status": "success",
+        "filename": "夜のタンカ.jpg",
+        "size": 142664
+      },
+      {
+        "status": "success",
+        "filename": "基本水エネルギー.jpg",
+        "size": 65999
+      },
+      {
+        "status": "success",
+        "filename": "ヨルノズク.jpg",
+        "size": 231796
+      },
+      {
+        "status": "success",
+        "filename": "ヒトカゲ.jpg",
+        "size": 309527
+      },
+      {
+        "status": "success",
+        "filename": "すごいつりざお.jpg",
+        "size": 96426
+      },
+      {
+        "status": "success",
+        "filename": "カウンターキャッチャー.jpg",
+        "size": 545306
+      },
+      {
+        "status": "success",
+        "filename": "ホーホー.jpg",
+        "size": 720562
+      },
+      {
+        "status": "success",
+        "filename": "ピジョットex.jpg",
+        "size": 719253
+      },
+      {
+        "status": "success",
+        "filename": "ホーホー.jpg",
+        "size": 754545
+      },
+      {
+        "status": "success",
+        "filename": "ふしぎなアメ.jpg",
+        "size": 493169
+      },
+      {
+        "status": "success",
+        "filename": "きらめく結晶(ACE_SPEC).jpg",
+        "size": 414736
+      },
+      {
+        "status": "success",
+        "filename": "ポッポ.jpg",
+        "size": 847375
+      }
+    ]
+  },
+  "save_directory": "リザバレット"
+}
