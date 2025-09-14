@@ -1,0 +1,10 @@
+# ポケモンカード画像ダウンローダー 必要ライブラリ
+
+# HTTP通信（非同期）
+aiohttp>=3.8.0
+
+# ブラウザ自動化（JavaScript実行）
+selenium>=4.15.0
+
+# オプション: WebDriverの自動管理（推奨）
+webdriver-manager>=4.0.0
